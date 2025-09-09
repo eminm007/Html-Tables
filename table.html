@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Tables</title>
+</head>
+
+<body>
+    <table border="1" width="auto" cellspacing="4px" cellpadding="5px">
+
+        <tbody style="text-align: center;">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Country</th>
+            </tr>
+            <tr>
+                <td>Harry Depp</td>
+                <td>28</td>
+                <td>Britain</td>
+            </tr>
+            <tr>
+                <td>John Smith</td>
+                <td>35</td>
+                <td>USA</td>
+            </tr>
+            <tr>
+                <td>Ram Krishma</td>
+                <td>19</td>
+                <td>Nepal</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+
+    <table border="1" width="auto" cellspacing="10px" cellpadding="auto">
+
+        <tbody>
+
+            <tr>
+                <th>Product</th>
+                <th>Quantity</th>
+            </tr>
+            <tr>
+                <td>Harry Depp</td>
+                <td>3 Kilogram</td>
+            </tr>
+            <tr>
+                <td>Milk</td>
+                <td>3 Liters</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+
+    <span>Product info</span>
+    <table border="1" width="auto" cellspacing="3px" cellpadding="auto">
+
+        <tbody>
+
+            <tr>
+                <th>Product</th>
+                <th>Flavors</th>
+            </tr>
+            <tr>
+                <td rowspan="3">Milk</td>
+                <td>Almond</td>
+            </tr>
+            <tr>
+                <td>Mango</td>
+            </tr>
+            <tr>
+                <td>Chocolate</td>
+            </tr>
+            <tr>
+                <td colspan="2">There are exclusive flavors</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <table border="1" cellspacing="0" cellpadding="auto">
+
+        <tbody style="text-align: center;">
+            <tr>
+                <td width="auto" rowspan="6">section</td>
+                <td width="120px" height="100px" rowspan="3">subsection 1</td>
+                <td width="200px" style="text-align: left;">text 1</td>
+            </tr>
+            <tr>
+                <td style="text-align: left;">text 2</td>
+            </tr>
+            <tr>
+                <td style="text-align: left;">text 3</td>
+            </tr>
+            <tr>
+                <td width="120px" height="70px" rowspan="2">subsection 2</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+            </tr>
+            <tr>
+                <td>subsection 3</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+
+    <table border="1" width="200px" height="100px" cellspacing="0px" cellpadding="auto">
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td rowspan="2" style="text-align: left; vertical-align: top;">2</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+        </tbody>
+    </table>
+
+<br>
+
+<style cellspacing="4px">
+    table.custom-table {
+      border-collapse: collapse;
+      border: 3px solid #6c8784;
+    }
+    table.custom-table td {
+      border: 3px solid #6c8784;
+      padding: 10px;
+    }
+    table.custom-table th {
+      border: 3px solid #6c8784;
+      padding: 10px;
+    }
+  </style>
+  
+    <table border="1" width="300px" cellspacing="4px" cellpadding="5px" class="custom-table">
+
+        <tbody style="text-align: center;">
+            <tr>
+                <th colspan="3">Product</th>
+            </tr>
+            <tr>
+                <th>No</th>
+                <th>P.Name</th>
+                <th>P.Count</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Pen</td>
+                <td rowspan="3">50</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Book</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Dust</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+<br>
+
+<span>Table in HTML</span>
+<style>
+    table.custom-table {
+      border-collapse: separate; border-spacing: 2px;
+      border: 3px solid #6c8784;
+    }
+    table.custom-table td {
+      border: 3px solid #6c8784;
+      padding: 10px;
+    }
+    table.custom-table th {
+      border: 3px solid #6c8784;
+      padding: 10px;
+    }
+  </style>
+  
+    <table border="1" width="500px" cellspacing="4px" cellpadding="5px" class="custom-table">
+
+        <tbody style="text-align: center;">
+            <tr>
+                <td rowspan="2">A</td>
+                <td>B</td>
+                <td rowspan="3">D</td>
+                <td colspan="2">E</td>
+                <td>F</td>
+            </tr>
+            <tr>
+                <td>C</td>
+                <td rowspan="2">G</td>
+                <td rowspan="2">H</td>
+                <td rowspan="2">I</td>
+            </tr>
+            <tr>
+                <td colspan="2">J</td>
+            </tr>
+            <tr>
+                <td colspan="3">K</td>
+                <td>L</td>
+                <td colspan="2">M</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+
+
+    </body>
+</html>
